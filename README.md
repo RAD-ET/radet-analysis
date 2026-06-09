@@ -9,12 +9,38 @@
 
 This repository contains analysis scripts for the **RADET model (Radiation Advection Diffusivity-independent Evapotranspiration)**, a Google Earth Engine-based approach for estimating actual evapotranspiration (ET) ([Kim et al., 2026](https://doi.org/10.1016/j.rse.2026.115510)). For full model documentation, design details, input requirements, and supported collections, see the [radet-gee](https://github.com/RAD-ET/radet-gee) repository.
 
+## How to Cite
+
+If you use RADET in your work, please cite the paper:
+
+> Kim, Y., Huntington, J. L., Comini de Andrade, B., Johnson, M. S., Volk, J. M., Majumdar, S., Morton, C., & ReVelle, P. (2026). Thermodynamically constrained surface energy balance using medium-resolution remote sensing for efficient evapotranspiration mapping. *Remote Sensing of Environment*, 344, 115510. https://doi.org/10.1016/j.rse.2026.115510
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@article{kim2026radet,
+  title   = {Thermodynamically constrained surface energy balance using medium-resolution remote sensing for efficient evapotranspiration mapping},
+  author  = {Kim, Y. and Huntington, J. L. and Comini de Andrade, B. and Johnson, M. S. and Volk, J. M. and Majumdar, S. and Morton, C. and ReVelle, P.},
+  journal = {Remote Sensing of Environment},
+  volume  = {344},
+  pages   = {115510},
+  year    = {2026},
+  doi     = {10.1016/j.rse.2026.115510}
+}
+```
+
+</details>
+
+You can also cite the software release via the [Zenodo DOI](https://doi.org/10.5281/zenodo.18225224).
+
 ### Analysis
 
 The `analysis/` folder contains the following:
 
 - [runtime_comparison.ipynb](analysis/runtime_comparison.ipynb) — Compare runtimes of OpenET models
 - [eecu_analysis.py](analysis/eecu_analysis.py) — Analyze Earth Engine Compute Unit (EECU) usage across OpenET models
+
 
 ## Project Structure
 
