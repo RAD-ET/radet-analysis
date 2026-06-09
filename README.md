@@ -4,8 +4,8 @@
 [![R 4.4+](https://img.shields.io/badge/R-4.4+-276DC3.svg?logo=r&logoColor=white)](https://cran.r-project.org/)
 [![License](https://img.shields.io/badge/License-Apache%202.0-green)](LICENSE)
 [![GEE](https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?logo=google-earth&logoColor=white)](https://earthengine.google.com/)
-[![EarthArXiv Preprint](https://img.shields.io/badge/EarthArXiv-10.31223%2FX51B4P-blue)](https://doi.org/10.31223/X51B4P)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18225224.svg)](https://doi.org/10.5281/zenodo.18225224)
+[![Paper DOI](https://img.shields.io/badge/Paper-10.1016%2Fj.rse.2026.115510-green)](https://doi.org/10.1016/j.rse.2026.115510)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18225224.svg)](https://doi.org/10.5281/zenodo.18225224)
 
 This repository contains analysis scripts for the **RADET model (Radiation Advection Diffusivity-independent Evapotranspiration)**, a Google Earth Engine-based approach for estimating actual evapotranspiration (ET) ([Kim et al., 2026](https://doi.org/10.31223/X51B4P)). For full model documentation, design details, input requirements, and supported collections, see the [radet-gee](https://github.com/RAD-ET/radet-gee) repository.
 
@@ -101,4 +101,4 @@ install.packages(c(
 ```
 ## References
 
-Kim, Y., Huntington, J. L., Comini de Andrade, B., Johnson, M. S., Volk, J. M., Majumdar, S., Morton, C., & ReVelle, P. (2026). Thermodynamically constrained surface energy balance using medium-resolution remote sensing for efficient evapotranspiration mapping. *Accepted in Remote Sensing of Environment*. EarthArXiv (preprint): [https://doi.org/10.31223/X51B4P](https://doi.org/10.31223/X51B4P)
+Kim, Y., Huntington, J. L., Comini de Andrade, B., Johnson, M. S., Volk, J. M., Majumdar, S., Morton, C., & ReVelle, P. (2026). Thermodynamically constrained surface energy balance using medium-resolution remote sensing for efficient evapotranspiration mapping. *Remote Sensing of Environment*, 344, 115510. https://doi.org/10.1016/j.rse.2026.115510
