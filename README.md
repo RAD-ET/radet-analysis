@@ -4,10 +4,10 @@
 [![R 4.4+](https://img.shields.io/badge/R-4.4+-276DC3.svg?logo=r&logoColor=white)](https://cran.r-project.org/)
 [![License](https://img.shields.io/badge/License-Apache%202.0-green)](LICENSE)
 [![GEE](https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?logo=google-earth&logoColor=white)](https://earthengine.google.com/)
-[![Paper DOI](https://img.shields.io/badge/Paper-10.1016%2Fj.rse.2026.115510-green)](https://doi.org/10.1016/j.rse.2026.115510)
+[![Paper DOI](https://img.shields.io/badge/Paper-10.1016%2Fj.rse.2026.115510-orange)](https://doi.org/10.1016/j.rse.2026.115510)
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18225224.svg)](https://doi.org/10.5281/zenodo.18225224)
 
-This repository contains analysis scripts for the **RADET model (Radiation Advection Diffusivity-independent Evapotranspiration)**, a Google Earth Engine-based approach for estimating actual evapotranspiration (ET) ([Kim et al., 2026](https://doi.org/10.31223/X51B4P)). For full model documentation, design details, input requirements, and supported collections, see the [radet-gee](https://github.com/RAD-ET/radet-gee) repository.
+This repository contains analysis scripts for the **RADET model (Radiation Advection Diffusivity-independent Evapotranspiration)**, a Google Earth Engine-based approach for estimating actual evapotranspiration (ET) ([Kim et al., 2026](https://doi.org/10.1016/j.rse.2026.115510)). For full model documentation, design details, input requirements, and supported collections, see the [radet-gee](https://github.com/RAD-ET/radet-gee) repository.
 
 ### Analysis
 
