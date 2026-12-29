@@ -5,6 +5,7 @@ This folder contains scripts and notebooks for analyzing the performance of the 
 ## Subfolders
 
 - [analysis_R/](analysis_R/) — R scripts for merging flux/OpenET/RADET data and generating daily, monthly, and map figures used in [Kim et al. (2026)](https://doi.org/10.31223/X51B4P).
+- [landsat_harmonization/](landsat_harmonization/) — Fit and validate Landsat 7/8 EVI2 and NDMI corrections for RADET LAI.
 - [runtime_analysis/](runtime_analysis/) — Python scripts and notebooks for comparing runtimes and Earth Engine Compute Unit (EECU) usage across OpenET models.
 
 ## References
