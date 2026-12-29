@@ -38,6 +38,7 @@ You can also cite the software release via the [Zenodo DOI](https://doi.org/10.5
 
 The `analysis/` folder contains the following:
 
+- [Landsat harmonization](analysis/landsat_harmonization/) — Fit and validate EVI2 and NDMI corrections for RADET
 - [runtime_comparison.ipynb](analysis/runtime_comparison.ipynb) — Compare runtimes of OpenET models
 - [eecu_analysis.py](analysis/eecu_analysis.py) — Analyze Earth Engine Compute Unit (EECU) usage across OpenET models
 
@@ -55,6 +56,7 @@ radet-analysis/
 │   │   ├── 3_merge_data_monthly.r
 │   │   ├── 4_monthly_figures.R
 │   │   └── 5_KGE_improve_map.R
+│   ├── landsat_harmonization/  # Index regression and validation
 │   └── runtime_analysis/  # Runtime and EECU analysis
 │       ├── README.md
 │       ├── runtime_comparison.ipynb
